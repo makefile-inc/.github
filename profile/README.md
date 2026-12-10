@@ -9,6 +9,11 @@ For usage and examples see `README.md` in repository.
 - [common](https://github.com/makefile-inc/common) - contains base targets for another repos,
   like install binaries, create releases artifacts, git operations...
 
+- [agents-dev](https://github.com/makefile-inc/agents-dev) - targets add/sync AI-agents skills and dev container.
+  
+  Dependencies:
+  - `common` as git submodule.
+
 - [git-crypt](https://github.com/makefile-inc/git-crypt) - targets for using [git-crypt](https://github.com/AGWA/git-crypt).
   
   Dependencies:
